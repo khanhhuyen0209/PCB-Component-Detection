@@ -1,0 +1,11 @@
+# Parameters controlling candidate detection. Tune these to your dataset.
+min_area: 800
+# max_area:  (leave commented or null to auto compute based on image size)
+min_height: 20
+aspect_ratio_min: 0.3
+aspect_ratio_max: 6.0
+solidity_min: 0.2
+extent_min: 0.15
+edge_density_min: 0.005
+color_std_min: 10.0
+merge_iou_thresh: 0.25

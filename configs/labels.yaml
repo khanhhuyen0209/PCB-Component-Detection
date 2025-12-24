@@ -1,0 +1,14 @@
+LABEL_MAP:
+  cap1: capacitor
+  cap2: capacitor
+  cap3: capacitor
+  cap4: capacitor
+  cap: capacitor
+  capacitor: capacitor
+
+  resistor: resistor
+  resestor: resistor
+
+  mosfet: mosfet
+  mov: mov
+  transformer: transformer
